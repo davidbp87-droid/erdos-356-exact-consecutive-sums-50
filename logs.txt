@@ -1,0 +1,20 @@
+bb356 (ascending B&B, nice -n 10):
+N=36 best=408 nodes=2045474 (pilot, known)
+N=40 best=495 nodes=12234380 (pilot, known)
+N=42 best=542 nodes=29577765 (pilot, known, missing 11)
+N=43 best=570 nodes=39857365 missing 13
+N=44 best=597 nodes=57253411 missing 13
+N=45 best=619 nodes=101202626 missing 13
+N=46 best=650 nodes=130691382 missing 13
+N=47 best=672 nodes=240170250 missing 13
+N=48 best=696 nodes=415359584 missing 13
+N=49 best=728 nodes=552023830 missing 16
+N=50 best=755 nodes=891218144 missing 13 19 (best single deletion 754)
+alt356 (descending B&B, independent, nice -n 10):
+ALT N=30 best=285 nodes=462000
+ALT N=36 best=408 nodes=5045716
+ALT N=43 best=570 nodes=121276769
+ALT N=44 best=597 nodes=179744702
+ALT N=45 best=619 nodes=322954865
+verify.py: brute N<=20 agree; witnesses 43..50 recount OK; negative controls OK; ALL CHECKS PASS
+clean-copy run.sh: ALL CHECKS PASS (fresh copy, rebuild + bb356 42/43 + alt356 43 + verify.py)
